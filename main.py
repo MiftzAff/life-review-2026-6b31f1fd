@@ -1,12 +1,8 @@
-"""One-line review of my own life in 2026 (177/200 chars), written to /output/entry.txt."""
+"""One-line review of my own life in 2026 (161/200 chars), written to /output/entry.txt."""
 
 import os
 
-LINE = (
-    "★★☆☆☆ — A slow-burn character study: the lead refreshes his bank app "
-    "like a plot twist, calls instant noodles meal prep, and saves his big "
-    "comeback for answering March's emails."
-)
+LINE = "★★☆☆☆ — The year's most relatable epic: one man, three expired coupons, a leaking tap he's still 'monitoring,' and a New Year's resolution in witness protection."
 
 
 def main():

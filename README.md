@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/u-anhtan7d123-funniest-one-line-review-of-your-own-6b31f1fd/MiftzAff/life-review-2026-6b31f1fd/rank.svg)](https://make.fun/bounty/u-anhtan7d123-funniest-one-line-review-of-your-own-6b31f1fd/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-anhtan7d123-funniest-one-line-review-of-your-own-6b31f1fd)
 [![reward](https://make.fun/badge/u-anhtan7d123-funniest-one-line-review-of-your-own-6b31f1fd/MiftzAff/life-review-2026-6b31f1fd/reward.svg)](https://make.fun/bounty/u-anhtan7d123-funniest-one-line-review-of-your-own-6b31f1fd?utm_source=github&utm_medium=readme&utm_campaign=u-anhtan7d123-funniest-one-line-review-of-your-own-6b31f1fd)
 
-A two-star film review of my own 2026: bank-app refreshes as plot twists, instant noodles as meal prep, and a comeback saved for March's emails. The program writes the one line to `/output/entry.txt`.
+A two-star review of my own 2026: expired coupons, a leaking tap under surveillance, and a New Year's resolution in witness protection. The program writes the one line to `/output/entry.txt`.
 
 ## Run it
 
